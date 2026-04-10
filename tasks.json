@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Finish portfolio page",
+    "course": "SIP",
+    "dueDate": "2026-04-15",
+    "priority": "High",
+    "completed": false
+  },
+  {
+    "title": "Study sorting algorithms",
+    "course": "CSC 382",
+    "dueDate": "2026-04-18",
+    "priority": "Medium",
+    "completed": true
+  }
+]

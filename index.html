@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Task Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero-card">
+      <div>
+       
+        <h1>Student Task Tracker</h1>
+        
+      <div class="hero-stats">
+        <div class="stat-pill">📚 Organized Tasks</div>
+        <div class="stat-pill">🗓️ Due Dates</div>
+        <div class="stat-pill">⭐ Priorities</div>
+      </div>
+    </header>
+
+    <main class="main-grid">
+      <section class="panel form-panel">
+        <h2>Add a Task</h2>
+        <p class="panel-copy">Create a new school task and keep your schedule tidy.</p>
+        <form id="taskForm">
+          <input type="text" id="title" placeholder="Task title" required />
+          <input type="text" id="course" placeholder="Course" required />
+          <div class="two-col">
+            <label for="dueDate">Due Date</label>
+            <input type="date" id="dueDate" required />
+            <label for="priority">Priority</label>
+            <select id="priority">
+              <option>High</option>
+              <option>Medium</option>
+              <option>Low</option>
+            </select>
+          </div>
+          <button type="submit">Add Task ✨</button>
+        </form>
+      </section>
+
+      <section class="panel side-panel">
+        <h2>Project Notes</h2>
+        <ul class="tips-list">
+        
+          <li>Uses task cards with priority labels</li>
+          <li>Lets you toggle completion in the browser</li>
+        </ul>
+       
+      </section>
+    </main>
+
+    <section class="tasks-section">
+      <div class="section-head">
+        <h2>Task Board</h2>
+        
+      </div>
+      <div id="taskList" class="task-list"></div>
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
